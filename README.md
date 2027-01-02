@@ -15,7 +15,8 @@ To create a cylindrical shaft/roller assembly by positioning and constraining th
 5. Save the final assembly and inspect it in isometric view.
 
 ## Output Screenshot
-![Experiment 08 – Cylindrical shaft assembly](Screenshots/Experiment-08.webp)
+<img width="1280" height="647" alt="image" src="https://github.com/user-attachments/assets/c11d7c94-f34d-49e5-9b7f-c7bb20f041e5" />
+
 
 ## Result
 The cylindrical shaft assembly was created and displayed in CATIA Assembly Design.
